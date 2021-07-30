@@ -35,7 +35,9 @@
     > 여기서 숫자 앞의 값만 결과값으로 받으려면 어떻게 패턴을 짜야할까?   
     * lookahead positive `/^[a-zA-Z-\s]+(?=\d)/gi`  
     * lookahead negative `/^((?!\d).)+/gi`    
-     
+
+ 7. **참고**  
+  [전체소스코드](https://github.com/live-small/problem-solving-/blob/main/programmers/Lv2/%ED%8C%8C%EC%9D%BC%EB%AA%85%EC%A0%95%EB%A0%AC.js) 
 
 
 ***
