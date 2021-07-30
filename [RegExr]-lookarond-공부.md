@@ -32,7 +32,7 @@
  6. **활용**  
    [파일명정렬](https://programmers.co.kr/learn/courses/30/lessons/17686) 
   `["img12.png", "img10.png", "img02.png", "img1.png", "IMG01.GIF", "img2.JPG"]`  
-    > 여기서 숫자 앞의 값만 결과값으로 받으려면 어떻게 정규표현식을 활용할 수 있을까?   
+    > 여기서 숫자 앞의 값만 결과값으로 받으려면 어떻게 패턴을 짜야할까?   
     * lookahead positive `/^[a-zA-Z-\s]+(?=\d)/gi`  
     * lookahead negative `/^((?!\d).)+/gi`    
      
